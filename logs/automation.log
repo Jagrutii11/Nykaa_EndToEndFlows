@@ -1,0 +1,19 @@
+
+2025-12-02 23:54:18.057 [main] INFO  TestCases.NykaaTest - ******** Starting TC01_AccountRegistrationTest *********
+2025-12-02 23:59:19.946 [main] INFO  TestCases.NykaaTest - ******** Starting TC01_AccountRegistrationTest *********
+2025-12-03 00:00:13.477 [main] INFO  TestCases.NykaaTest - ******** Starting TC01_AccountRegistrationTest *********
+2025-12-03 10:59:08.638 [main] INFO  TestCases.NykaaTest - ******** Starting TC01_AccountRegistrationTest *********
+2025-12-03 10:59:15.569 [main] INFO  TestCases.NykaaTest - Navigated to: https://www.nykaa.com/
+2025-12-03 10:59:16.899 [main] INFO  TestCases.NykaaTest - Searching for product: vitamin c serum for face
+2025-12-03 10:59:16.899 [main] INFO  TestCases.NykaaTest - Searching the product into serach Bar
+2025-12-03 10:59:16.945 [main] INFO  TestCases.NykaaTest - Search page loaded successfully
+2025-12-03 10:59:17.227 [main] INFO  TestCases.NykaaTest - Clicked product: Dot & Key 10% Vitamin C
+2025-12-03 10:59:17.257 [main] INFO  TestCases.NykaaTest - Switched to product detail window
+2025-12-03 10:59:17.257 [main] INFO  TestCases.NykaaTest - Switched to product window
+2025-12-03 10:59:18.393 [main] INFO  TestCases.NykaaTest - Clicked Add to Bag button
+2025-12-03 10:59:18.549 [main] INFO  TestCases.NykaaTest - Opened Cart page
+2025-12-03 10:59:18.549 [main] INFO  TestCases.NykaaTest - Clicked on cart option
+2025-12-03 10:59:32.628 [main] INFO  TestCases.NykaaTest - Clicked delete icon
+2025-12-03 10:59:32.794 [main] INFO  TestCases.NykaaTest - Confirmed delete action
+2025-12-03 10:59:32.794 [main] INFO  TestCases.NykaaTest - clicked on delete button
+2025-12-03 10:59:34.002 [main] INFO  TestCases.NykaaTest - Successfully redirected to homepage
